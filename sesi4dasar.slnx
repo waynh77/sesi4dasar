@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ATM/ATM.csproj" />
+  <Project Path="ContohImplementasi/ContohImplementasi.csproj" />
+  <Project Path="sesi4dasar/sesi4dasar.csproj" />
+</Solution>
